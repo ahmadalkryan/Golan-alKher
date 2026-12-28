@@ -1,0 +1,8 @@
+# محررات وأدوات محلية
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# سجلات محلية
+*.log
